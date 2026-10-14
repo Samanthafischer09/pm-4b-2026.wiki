@@ -1,1 +1,1 @@
-Das ist ein [[Demo-Seite]].
+Das ist ein [[Demo‐Seite]].
